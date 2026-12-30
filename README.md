@@ -1,8 +1,8 @@
-# Ember Steady Momentum
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/pranatakripto95/ember-steady-momentum/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/pranatakripto95/ember-steady-momentum/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
 
-![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)
-![rank](https://make.fun/badge/predicted-stocks-week-01/pranatakripto95/ember-steady-momentum/rank.svg)
-![reward](https://make.fun/badge/predicted-stocks-week-01/pranatakripto95/ember-steady-momentum/reward.svg)
+# Ember Steady Momentum
 
 A live US equities paper-trading bot for the make.fun
 **predicted-stocks-week-01** race on [predicted.gg](https://predicted.gg):
